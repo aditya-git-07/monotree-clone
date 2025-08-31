@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Monotree — Clone (College Submission)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Monotree</a>
+
+      <nav class="nav desktop-nav" aria-label="Primary">
+        <a href="#product">Product</a>
+        <a href="#why">Why us?</a>
+        <a href="#cases">Cases</a>
+        <a href="#about">About</a>
+        <a href="#blog">Blog</a>
+      </nav>
+
+      <div class="actions">
+        <button class="btn-outline demo-btn">Book a demo</button>
+
+        <div class="lang" id="langToggle" tabindex="0" aria-haspopup="listbox" aria-expanded="false">
+          <span class="lang-label">English</span>
+          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5z" /></svg>
+          <ul class="lang-list" role="listbox" aria-hidden="true">
+            <li tabindex="0">English</li>
+            <li tabindex="0">Español</li>
+          </ul>
+        </div>
+
+        <button class="hambtn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+      <a href="#product">Product</a>
+      <a href="#why">Why us?</a>
+      <a href="#cases">Cases</a>
+      <a href="#about">About</a>
+      <a href="#blog">Blog</a>
+      <button class="btn-block demo-btn">Book a demo</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container grid-hero">
+      <div class="hero-left">
+        <h1>Put people <span class="accent">first</span></h1>
+        <p class="lead">Fast, user-friendly and engaging — transform HR into people and culture, and streamline your daily operations with your own branded app.</p>
+
+        <div class="cta-row">
+          <button class="btn-primary">Book a demo</button>
+          <a class="btn-outline" href="#product">See all features →</a>
+        </div>
+
+        <div class="logo-badges">
+          <div class="badge">CAF</div>
+          <div class="badge">MAD</div>
+          <div class="badge">GAS</div>
+          <div class="badge">GUL</div>
+          <div class="badge">FAA</div>
+          <div class="badge">COF</div>
+        </div>
+
+        <div class="metrics">
+          <div><div class="big">4.9</div><div class="muted">Average user rating</div></div>
+          <div><div class="big">75.2%</div><div class="muted">Average daily activity</div></div>
+          <div><div class="big">4.2</div><div class="muted">Average daily app opens</div></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card carousel" id="carousel" aria-roledescription="carousel">
+          <div class="track" id="track">
+            <figure class="slide">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=60" alt="Put people first"/>
+              <figcaption><strong>Put people first</strong><span>Fast, user-friendly and engaging — transform HR into people and culture.</span></figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1400&q=60" alt="AI Chat Bot"/>
+              <figcaption><strong>AI Chat Bot for employees</strong><span>Answers employee questions instantly using your content.</span></figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="https://images.unsplash.com/photo-1508385082359-f4f7b0a8f7b9?auto=format&fit=crop&w=1400&q=60" alt="Integrations"/>
+              <figcaption><strong>Integrations & Automation</strong><span>Seamlessly connect schedules, user data and operations.</span></figcaption>
+            </figure>
+          </div>
+
+          <button class="carousel-prev" aria-label="Previous slide">‹</button>
+          <button class="carousel-next" aria-label="Next slide">›</button>
+
+          <div class="dots" id="dots" role="tablist" aria-label="Slide dots"></div>
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini">Communication & Social<div class="mini-sub">Chats, Walls, Events</div></div>
+          <div class="mini">Onboarding & Training<div class="mini-sub">Courses, Handbooks</div></div>
+          <div class="mini">Daily Operations<div class="mini-sub">To-dos & Forms</div></div>
+          <div class="mini">Well-being & Retention<div class="mini-sub">Surveys & eNPS</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="product" class="container section">
+      <h2>Product highlights</h2>
+      <p class="muted">All the tools you need to build a people-first app for your organization.</p>
+
+      <div class="grid cards">
+        <article>
+          <div class="icon">CS</div>
+          <h3>Communication & Social</h3>
+          <p>Chats, social walls & events to keep teams aligned and social.</p>
+          <a href="#">Learn more →</a>
+        </article>
+
+        <article>
+          <div class="icon">IT</div>
+          <h3>Information & Training</h3>
+          <p>Onboarding, courses, handbooks and rich media.</p>
+          <a href="#">Learn more →</a>
+        </article>
+
+        <article>
+          <div class="icon">DO</div>
+          <h3>Daily Operations</h3>
+          <p>To-do lists, forms and checklists to streamline operations.</p>
+          <a href="#">Learn more →</a>
+        </article>
+
+        <article>
+          <div class="icon">WR</div>
+          <h3>Well-being & Retention</h3>
+          <p>Satisfaction surveys and development tools.</p>
+          <a href="#">Learn more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="cases" class="container section">
+      <div class="section-head">
+        <h2>What do our customers say?</h2>
+        <a href="#" class="muted link">Read all our cases →</a>
+      </div>
+
+      <div class="grid testimonials">
+        <blockquote>“Monotree helped create a community across our restaurants. It’s great to collaborate with Monotree; it’s dynamic, and we brainstorm about features.”<footer>— Mia Birk</footer></blockquote>
+        <blockquote>“We saw engagement increase across our stores after launching the app — simple, clean and people-focused.”<footer>— Jonas R</footer></blockquote>
+        <blockquote>“Easy onboarding and scheduling integrations saved us hours each week.”<footer>— Signe L</footer></blockquote>
+      </div>
+    </section>
+
+    <section id="integrations" class="container section">
+      <h3>Fully automatic integrations</h3>
+      <p class="muted">Our system integrates with major scheduling platforms so you can import your entire organization with one click.</p>
+
+      <div class="integration-grid">
+        <div class="int">flexybox.com</div>
+        <div class="int">caspeco.se</div>
+        <div class="int">titanplan.com</div>
+        <div class="int">lessor.dk</div>
+        <div class="int">tamigo.com</div>
+        <div class="int">smartplan.dk</div>
+        <div class="int">planday.com</div>
+        <div class="int">personio.com</div>
+        <div class="int">quinyx.com</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">Monotree</div>
+        <p class="muted">Put people first.</p>
+      </div>
+
+      <div>
+        <div class="muted">Product</div>
+        <ul class="footer-links">
+          <li>Features</li>
+          <li>Targeting</li>
+          <li>Integrations</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="muted">Contact</div>
+        <div class="muted">contact@monotree.com</div>
+        <div class="muted">+45 3111 0003</div>
+      </div>
+    </div>
+
+    <div class="copyright">ISAE 3000 certified • 2025 © Monotree ApS</div>
+  </footer>
+
+  <div class="cookie" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+    <div class="cookie-inner container">
+      <p>We use cookies to enhance your experience on our website. Read our privacy policy for more details.</p>
+      <div class="cookie-actions">
+        <button id="acceptCookies" class="btn-primary">Accept</button>
+        <button id="rejectCookies" class="btn-outline">Reject</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
